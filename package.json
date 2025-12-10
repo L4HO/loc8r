@@ -1,0 +1,29 @@
+{
+  "name": "Getting-MEAN-2nd-edition",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www"
+  },
+  "engines": {
+    "node": ">=11.0.0",
+    "npm": ">=6.4.0"
+  },
+  "dependencies": {
+    "body-parser": "~1.19.0",
+    "cookie-parser": "~1.4.4",
+    "debug": "^4.4.3",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "express-jwt": "^8.5.1",
+    "http-errors": "^1.7.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.4",
+    "morgan": "^1.10.1",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "pug": "^3.0.3",
+    "request": "^2.88.0",
+    "serve-favicon": "~2.5.0"
+  }
+}
